@@ -1,0 +1,41 @@
+:root {
+  --color-bg: #000000;
+  --color-text: #ffffff;
+  --color-button-bg: #ffffff;
+  --color-button-text: #000000;
+
+  --font-family: 'Golos Text', sans-serif;
+  --font-weight: 400;
+
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  --container-width: min(95vw, 75.625rem);
+  --container-padding: clamp(1rem, 4vw, 3rem);
+
+  --font-size-title: clamp(1.125rem, 1.5vw, 1.5rem);
+  --font-size-word: clamp(2.5rem, 6.25vw, 7.5rem);
+  --font-size-button: clamp(1.25rem, 1.5vw, 1.5rem);
+
+  --line-height-title: 1.25;
+  --line-height-word: 1;
+  --line-height-button: 1.33;
+
+  --letter-spacing-word: clamp(-0.1rem, -0.25vw, -0.3rem);
+
+  --opacity-title: 0.5;
+
+  --gap-text: clamp(0.5rem, 2vw, 2rem);
+  --image-height: clamp(1.75rem, 4.375vw, 5.25rem);
+  --image-radius: 10rem;
+
+  --footer-height: clamp(3.75rem, 5vw, 5rem);
+  --button-padding-x: clamp(2.5rem, 3.75vw, 3.75rem);
+  --button-padding-y: clamp(1rem, 1.5vw, 1.5rem);
+  --button-corner: clamp(1rem, 1.25vw, 1.25rem);
+
+  --transition: 0.2s;
+}
